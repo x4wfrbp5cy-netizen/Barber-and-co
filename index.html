@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>Barber & Co — Barber premium à Paris 11</title>
+  <meta name="description" content="Barber & Co à Paris 11 : coupes homme, dégradés, barbe, rasage traditionnel. Ambiance premium, prise de rendez-vous en ligne." />
+  <link rel="canonical" href="https://example.com/index.html" />
+
+  <meta property="og:title" content="Barber & Co — Barber premium à Paris 11" />
+  <meta property="og:description" content="Coupes homme, dégradés, barbe, rasage traditionnel. Prise de rendez-vous en ligne." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/logo-barberandco.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="images/logo-barberandco.png" type="image/png" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    :root{
+      --hero-url: url("https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1800&q=80");
+    }
+    /* Logo (au cas où tu ne l’as pas encore ajouté dans styles.css) */
+    .logo{
+      height:40px;
+      width:auto;
+      display:block;
+      filter: drop-shadow(0 4px 10px rgba(0,0,0,.35));
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BarberShop",
+    "name": "Barber & Co",
+    "image": "images/logo-barberandco.png",
+    "telephone": "+33 1 23 45 67 89",
+    "email": "contact@barberandco.fr",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "12 rue des Artisans",
+      "addressLocality": "Paris",
+      "postalCode": "75011",
+      "addressCountry": "FR"
+    },
+    "openingHours": "Tu-Sa 09:00-19:00",
+    "url": "https://example.com"
+  }
+  </script>
+</head>
+
+<body>
+
+  <div class="topbar">
+    <div class="container nav">
+
+      <!-- BRAND AVEC LOGO -->
+      <a class="brand" href="index.html" aria-label="Retour accueil">
+        <img src="images/logo-barberandco.png" alt="Barber & Co" class="logo">
+        <div class="brand-name">
+          <strong>Barber & Co</strong>
+          <span>Paris 11 • Barber premium</span>
+        </div>
+      </a>
+
+      <div class="nav-links">
+        <a data-nav href="index.html">Accueil</a>
+        <a data-nav href="histoire.html">Notre histoire</a>
+        <a data-nav href="tarifs.html">Tarifs</a>
+        <a data-nav href="contact.html" class="btn">Contact / RDV</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="kicker">Tradition • Précision • Style</div>
+      <h1 class="h1">L’art du barber<br/>au service de ton style</h1>
+      <p class="lead">
+        Coupes homme, dégradés, barbe et rasage traditionnel. Une expérience premium dans une ambiance
+        authentique, avec des finitions impeccables.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="contact.html#rdv">Prendre rendez-vous</a>
+        <a class="btn" href="tarifs.html">Voir les tarifs</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Pourquoi Barber & Co</h2>
+      <p class="section-sub">Une approche artisanale, des produits de qualité, et une exigence constante sur les détails.</p>
+
+      <div class="grid-2">
+        <div class="card">
+          <!-- IMAGE (tu peux aussi la passer en local plus tard si tu veux) -->
+          <img class="photo"
+               alt="Barber en action"
+               src="https://images.unsplash.com/photo-1517832606294-7e0c6b3b38cf?auto=format&fit=crop&w=1400&q=80">
+        </div>
+
+        <div class="card card-pad">
+          <div class="list">
+            <div class="bullet"><i></i>Diagnostic rapide : forme du visage, densité, implantations, style.</div>
+            <div class="bullet"><i></i>Coupe précise : contours nets, dégradés propres, finitions contrôlées.</div>
+            <div class="bullet"><i></i>Barbe structurée : lignes adaptées, travail au ciseau/tondeuse, soin.</div>
+            <div class="bullet"><i></i>Ambiance premium : hygiène, confort, ponctualité.</div>
+          </div>
+          <div class="hero-cta" style="margin-top:18px;">
+            <a class="btn btn-primary" href="contact.html#rdv">Réserver</a>
+            <a class="btn" href="histoire.html">Découvrir le salon</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container split">
+      <div>
+        <div style="font-weight:900; letter-spacing:.7px; text-transform:uppercase;">Barber & Co</div>
+        <div>12 rue des Artisans, 75011 Paris</div>
+        <div>01 23 45 67 89 • contact@barberandco.fr</div>
+      </div>
+      <div style="text-align:right;">
+        <div>© 2026 Barber & Co</div>
+        <div><a href="contact.html#mentions">Mentions légales</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

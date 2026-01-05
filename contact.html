@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>Contact & Rendez-vous — Barber & Co</title>
+  <meta name="description" content="Contactez Barber & Co : adresse, horaires, plan et prise de rendez-vous." />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    :root{
+      --hero-url: url("https://images.unsplash.com/photo-1517832606294-7e0c6b3b38cf?auto=format&fit=crop&w=1800&q=80");
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<div class="topbar">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <svg width="40" height="40" viewBox="0 0 64 64" fill="none">
+        <path d="M18 46c6 8 22 8 28 0" stroke="#c9a24d" stroke-width="3" stroke-linecap="round"/>
+        <path d="M18 28c6-8 22-8 28 0" stroke="#c9a24d" stroke-width="3" stroke-linecap="round"/>
+        <path d="M22 20h20" stroke="#c9a24d" stroke-width="3" stroke-linecap="round"/>
+        <path d="M22 52h20" stroke="#c9a24d" stroke-width="3" stroke-linecap="round"/>
+        <path d="M28 26v12" stroke="#c9a24d" stroke-width="3" stroke-linecap="round"/>
+        <path d="M36 26v12" stroke="#c9a24d" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <div class="brand-name">
+        <strong>Barber & Co</strong>
+        <span>Paris 11 • Barber premium</span>
+      </div>
+    </a>
+
+    <div class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="histoire.html">Notre histoire</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="contact.html" class="active">Contact / RDV</a>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container hero-inner">
+    <div class="kicker">Contact • Plan • Rendez-vous</div>
+    <h1 class="h1">Contact & RDV</h1>
+    <p class="lead">
+      Prends rendez-vous ou contacte-nous. Réponse sous 24h ouvrées.
+    </p>
+  </div>
+</header>
+
+<!-- CONTACT -->
+<section class="section" id="rdv">
+  <div class="container">
+    <h2 class="section-title">Nous contacter</h2>
+    <p class="section-sub">
+      Formulaire de contact et plan d’accès. Carte OpenStreetMap (affichage garanti).
+    </p>
+
+    <div class="grid-2">
+
+      <!-- FORMULAIRE -->
+      <div class="card card-pad">
+        <form method="post">
+          <div class="form">
+            <div class="field">
+              <label>Nom & prénom</label>
+              <input type="text" placeholder="Ex : Lucas Martin" required>
+            </div>
+
+            <div class="field">
+              <label>Email</label>
+              <input type="email" placeholder="exemple@mail.com" required>
+            </div>
+
+            <div class="field">
+              <label>Téléphone</label>
+              <input type="tel" placeholder="06 12 34 56 78">
+            </div>
+
+            <div class="field">
+              <label>Prestation</label>
+              <select required>
+                <option value="" disabled selected>Choisir…</option>
+                <option>Coupe classique</option>
+                <option>Dégradé américain</option>
+                <option>Coupe + barbe</option>
+                <option>Taille de barbe</option>
+                <option>Rasage traditionnel</option>
+                <option>Coupe enfant</option>
+                <option>Prestation premium</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>Date souhaitée</label>
+              <input type="date">
+            </div>
+
+            <div class="field">
+              <label>Heure souhaitée</label>
+              <input type="time">
+            </div>
+
+            <div class="field" style="grid-column:1/-1;">
+              <label>Message</label>
+              <textarea placeholder="Précisions éventuelles…"></textarea>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Envoyer</button>
+            <a class="btn" href="mailto:contact@barberandco.fr">Envoyer par email</a>
+          </div>
+        </form>
+      </div>
+
+      <!-- MAP -->
+      <div class="card">
+        <iframe
+          class="map"
+          loading="lazy"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=2.36%2C48.84%2C2.40%2C48.86&layer=mapnik&marker=48.85%2C2.38"
+          title="Plan Barber & Co (OpenStreetMap)">
+        </iframe>
+
+        <div class="card-pad">
+          <div class="list">
+            <div class="bullet"><i></i><strong>Adresse :</strong> 12 rue des Artisans, 75011 Paris</div>
+            <div class="bullet"><i></i><strong>Téléphone :</strong> 01 23 45 67 89</div>
+            <div class="bullet"><i></i><strong>Email :</strong> contact@barberandco.fr</div>
+            <div class="bullet"><i></i><strong>Horaires :</strong> Mar–Sam • 9h–19h</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- MENTIONS -->
+    <div id="mentions" class="card card-pad" style="margin-top:30px;">
+      <h2 class="section-title" style="text-align:left;font-size:18px;">Mentions légales</h2>
+      <p class="small">
+        Barber & Co (fictif) — 12 rue des Artisans, 75011 Paris<br>
+        Téléphone : 01 23 45 67 89 — Email : contact@barberandco.fr<br>
+        SIRET : 123 456 789 00000 — Site de démonstration<br>
+        Carte fournie par OpenStreetMap (licence ODbL)
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container split">
+    <div>
+      <strong>Barber & Co</strong><br>
+      12 rue des Artisans, 75011 Paris
+    </div>
+    <div style="text-align:right;">
+      © 2026 Barber & Co
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
